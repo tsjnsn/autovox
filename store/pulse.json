@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-23T06:32:45.798Z",
+  "fetchedAt": "2026-12-24T06:33:10.520Z",
   "extensionId": "aodlbiejdiibbpemagfngbdhaappejda",
   "name": "Autovox",
   "listingUrl": "https://chromewebstore.google.com/detail/autovox/aodlbiejdiibbpemagfngbdhaappejda",
   "reviewsUrl": "https://chromewebstore.google.com/detail/autovox/aodlbiejdiibbpemagfngbdhaappejda/reviews",
   "version": "0.4.1",
-  "userCount": 4,
+  "userCount": 5,
   "rating": null,
   "reviewCount": null,
   "size": "2.07MiB",
@@ -15,8 +15,8 @@
   "privacyPolicyUrl": "https://raw.githubusercontent.com/tsjnsn/autovox/refs/heads/main/PRIVACY.md",
   "reviews": [],
   "previous": {
-    "fetchedAt": "2026-12-22T06:32:35.786Z",
-    "userCount": 3,
+    "fetchedAt": "2026-12-23T06:32:45.798Z",
+    "userCount": 4,
     "rating": null,
     "reviewCount": null,
     "version": "0.4.1"
