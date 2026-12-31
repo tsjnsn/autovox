@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T06:32:56.525Z",
+  "fetchedAt": "2026-12-31T06:34:19.029Z",
   "extensionId": "aodlbiejdiibbpemagfngbdhaappejda",
   "name": "Autovox",
   "listingUrl": "https://chromewebstore.google.com/detail/autovox/aodlbiejdiibbpemagfngbdhaappejda",
   "reviewsUrl": "https://chromewebstore.google.com/detail/autovox/aodlbiejdiibbpemagfngbdhaappejda/reviews",
   "version": "0.4.1",
-  "userCount": 3,
+  "userCount": 2,
   "rating": null,
   "reviewCount": null,
   "size": "2.07MiB",
@@ -15,19 +15,20 @@
   "privacyPolicyUrl": "https://raw.githubusercontent.com/tsjnsn/autovox/refs/heads/main/PRIVACY.md",
   "reviews": [],
   "previous": {
-    "fetchedAt": "2026-12-27T06:30:55.758Z",
-    "userCount": null,
+    "fetchedAt": "2026-12-30T06:32:56.525Z",
+    "userCount": 3,
     "rating": null,
     "reviewCount": null,
     "version": "0.4.1"
   },
   "deltas": {
-    "userCount": null,
+    "userCount": -1,
     "rating": null,
     "reviewCount": null,
     "newReviewIds": []
   },
   "suggestedActions": [
-    "Listing conversion is the bottleneck: expand the Chrome Web Store long description and screenshots before adding product surface area."
+    "Listing conversion is the bottleneck: expand the Chrome Web Store long description and screenshots before adding product surface area.",
+    "User count dropped by 1. Check uninstall reasons in the Developer Dashboard and recent reviews."
   ]
 }
